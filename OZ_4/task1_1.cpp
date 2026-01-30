@@ -1,0 +1,10 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    long long fact;
+    for (int i = 1; i <= 10; i++) 
+    fact *= i;
+    cout << fact << "\n";
+    return 0;
+}
